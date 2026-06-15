@@ -1,5 +1,5 @@
 # Fragola
 Vom Eise befreit sind Strom und Bäche
-Durch des holden, belebenden Blick.
+Durch des Frühlings holden, belebenden Blick.
 
 Johann Wolfgang Goethe
